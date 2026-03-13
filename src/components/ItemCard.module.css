@@ -1,0 +1,101 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+  text-decoration: none;
+  color: var(--text-primary);
+  transition:
+    border-color 0.15s,
+    transform 0.15s,
+    box-shadow 0.15s;
+}
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+  text-decoration: none;
+}
+
+.legendary:hover {
+  border-color: var(--rarity-legendary);
+  box-shadow: 0 4px 20px rgba(251, 191, 36, 0.15);
+}
+.epic:hover {
+  border-color: var(--rarity-epic);
+  box-shadow: 0 4px 20px rgba(192, 132, 252, 0.15);
+}
+.rare:hover {
+  border-color: var(--rarity-rare);
+  box-shadow: 0 4px 20px rgba(96, 165, 250, 0.15);
+}
+.uncommon:hover {
+  border-color: var(--rarity-uncommon);
+  box-shadow: 0 4px 20px rgba(74, 222, 128, 0.15);
+}
+.common:hover {
+  border-color: var(--rarity-common);
+  box-shadow: 0 4px 20px rgba(156, 163, 175, 0.15);
+}
+
+.iconWrap {
+  aspect-ratio: 1;
+  background-color: var(--bg-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+.icon {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.iconPlaceholder {
+  font-size: 2rem;
+  color: var(--text-muted);
+}
+
+.info {
+  padding: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.name {
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.3;
+  color: var(--text-primary);
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+  align-items: center;
+}
+
+.type {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  background: var(--bg-hover);
+  border-radius: 3px;
+  padding: 0.1rem 0.4rem;
+}
+
+.value {
+  font-size: 0.75rem;
+  color: var(--rarity-legendary);
+  margin-top: 0.2rem;
+}
+
+.coin {
+  opacity: 0.8;
+}
