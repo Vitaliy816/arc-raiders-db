@@ -6,19 +6,7 @@ const FEATURES = [
     to: "/items",
     icon: "🎒",
     title: "Item Database",
-    desc: "Browse all items in ARC Raiders — weapons, armor, materials, consumables and more. Filter by type or rarity.",
-  },
-  {
-    to: "/quests",
-    icon: "📋",
-    title: "Quest Database",
-    desc: "Explore all quests from every trader. See objectives, required items to hand in, and what you get as rewards.",
-  },
-  {
-    to: "/arcs",
-    icon: "⚡",
-    title: "ARCs",
-    desc: "Browse ARC activities and missions found in the game world with their associated loot.",
+    desc: "Browse all items in ARC Raiders such as weapons, armor, materials, consumables and more. Filter by type or rarity.",
   },
   {
     to: "/traders",

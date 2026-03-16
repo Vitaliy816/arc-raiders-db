@@ -1,8 +1,7 @@
 const BASE_URL = "/api/arc-raiders";
 
-// Simple in-memory cache to avoid hammering the API
 const cache = new Map();
-const CACHE_TTL = 5 * 60 * 1000; // 5 minutes
+const CACHE_TTL = 5 * 60 * 1000;
 
 async function fetchWithCache(url) {
   const cached = cache.get(url);
@@ -31,27 +30,7 @@ export async function fetchItems({
 }
 
 export async function fetchItemById(id) {
-  return fetchWithCache(
-    `${BASE_URL}/items?search=${encodeURIComponent(id)}&limit=1`,
-  );
-}
-
-export async function fetchQuests({
-  page = 1,
-  limit = 24,
-  search = "",
-  trader = "",
-} = {}) {
-  const params = new URLSearchParams({ page, limit });
-  if (search) params.set("search", search);
-  if (trader) params.set("trader", trader);
-  return fetchWithCache(`${BASE_URL}/quests?${params}`);
-}
-
-export async function fetchArcs({ page = 1, limit = 24, search = "" } = {}) {
-  const params = new URLSearchParams({ page, limit });
-  if (search) params.set("search", search);
-  return fetchWithCache(`${BASE_URL}/arcs?${params}`);
+  return fetchWithCache(`${BASE_URL}/items?id=${encodeURIComponent(id)}`);
 }
 
 export async function fetchTraders() {

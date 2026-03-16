@@ -25,9 +25,6 @@ export default function ItemCard({ item }) {
         <div className={styles.name}>{item.name}</div>
         <div className={styles.meta}>
           <RarityBadge rarity={item.rarity} />
-          {item.item_type && (
-            <span className={styles.type}>{item.item_type}</span>
-          )}
         </div>
         {item.value > 0 && (
           <div className={styles.value}>

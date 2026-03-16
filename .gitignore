@@ -12,6 +12,13 @@ dist
 dist-ssr
 *.local
 
+# secure files
+.env
+.env.*.local
+*.pem
+*.key
+*.crt
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

@@ -2,10 +2,6 @@
 
 A community-built game database for **ARC Raiders** — browse items, quests, ARCs, and trader inventories.
 
-## Live Demo
-
-Deployed via Vercel — link coming soon.
-
 ## Features
 
 - **Item Database** — Search and filter all in-game items by name, type, and rarity. View detailed stats, crafting info, and more.

@@ -23,22 +23,6 @@ export default function Navbar() {
             Items
           </NavLink>
           <NavLink
-            to="/quests"
-            className={({ isActive }) =>
-              isActive ? styles.activeLink : styles.link
-            }
-          >
-            Quests
-          </NavLink>
-          <NavLink
-            to="/arcs"
-            className={({ isActive }) =>
-              isActive ? styles.activeLink : styles.link
-            }
-          >
-            ARCs
-          </NavLink>
-          <NavLink
             to="/traders"
             className={({ isActive }) =>
               isActive ? styles.activeLink : styles.link
